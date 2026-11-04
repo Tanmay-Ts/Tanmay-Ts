@@ -15,12 +15,13 @@ Portfolio: [tanmay-ts.github.io](https://tanmay-ts.github.io/)
 
 ## Open source
 
-- [existence-master/Sentient#476](https://github.com/existence-master/Sentient/pull/476): memory saves the user's name instead of "the user" (merged)
+- [existence-master/Sentient#479](https://github.com/existence-master/Sentient/pull/479): an OpenAI-compatible API so other apps can chat with Sentient, with its approvals still in place (merged)
+- [aws-powertools/powertools-lambda-python#8617](https://github.com/aws-powertools/powertools-lambda-python/pull/8617): wrap `GetParameters` client errors in `get_parameters_by_name` (merged, released in v3.39.0)
+- [existence-master/Sentient#515](https://github.com/existence-master/Sentient/pull/515): demo seed scripts stay quiet and never touch the real data folder (merged)
 - [existence-master/Sentient#486](https://github.com/existence-master/Sentient/pull/486): activity timeline finds a tool call's details by its id, not its timestamp (merged)
+- [existence-master/Sentient#476](https://github.com/existence-master/Sentient/pull/476): memory saves the user's name instead of "the user" (merged)
 - [liliu-z/stashbase#225](https://github.com/liliu-z/stashbase/pull/225): scheduled-task run results, missed days, Windows test fixes (merged)
 - [j-haacker/CryoSwath#52](https://github.com/j-haacker/CryoSwath/pull/52): pixi support and install docs (merged)
-- [aws-powertools/powertools-lambda-python#8617](https://github.com/aws-powertools/powertools-lambda-python/pull/8617): wrap `GetParameters` client errors in `get_parameters_by_name` (open)
-- [existence-master/Sentient#479](https://github.com/existence-master/Sentient/pull/479): an OpenAI-compatible API so other apps can chat with Sentient, with its approvals still in place (open)
 
 ## Contact
 
