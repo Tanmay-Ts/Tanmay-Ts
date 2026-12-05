@@ -1,7 +1,27 @@
-# Tanmay Surte
+```text
+████████╗ █████╗ ███╗   ██╗███╗   ███╗ █████╗ ██╗   ██╗
+╚══██╔══╝██╔══██╗████╗  ██║████╗ ████║██╔══██╗╚██╗ ██╔╝
+   ██║   ███████║██╔██╗ ██║██╔████╔██║███████║ ╚████╔╝
+   ██║   ██╔══██║██║╚██╗██║██║╚██╔╝██║██╔══██║  ╚██╔╝
+   ██║   ██║  ██║██║ ╚████║██║ ╚═╝ ██║██║  ██║   ██║
+   ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝     ╚═╝╚═╝  ╚═╝   ╚═╝
+```
 
-AI engineer building LLM agents and the tests and evals that keep them honest.
-Forward Deployed Engineer at Navayuvak Entrepreneurs · founder of [Vigil](https://getvigil.in) · B.E. AI & Data Science, Mumbai (2027).
+```console
+$ whoami
+Tanmay Surte, AI engineer
+builds LLM agents, and the tests and evals that keep them honest
+
+$ cat focus.txt
+→ agent safety: prompt injection, approvals, guards in code the model can't talk past
+→ evals that check what a model does, not what it says it does
+→ small open models on everyday laptops
+
+$ cat off-hours.txt
+MMA: drill, spar, watch the tape, fix one thing. same loop as a good eval.
+```
+
+Building full-time: open source, [Vigil](https://getvigil.in) and independent research on LLM evaluation · B.E. AI & Data Science, Mumbai (2027).
 
 Portfolio: [tanmay-ts.github.io](https://tanmay-ts.github.io/)
 
@@ -15,13 +35,26 @@ Portfolio: [tanmay-ts.github.io](https://tanmay-ts.github.io/)
 
 ## Open source
 
-- [existence-master/Sentient#479](https://github.com/existence-master/Sentient/pull/479): an OpenAI-compatible API so other apps can chat with Sentient, with its approvals still in place (merged)
+- [strands-agents/harness-sdk#6295](https://github.com/strands-agents/harness-sdk/pull/6295): Ollama models stream their thinking, and reasoning from other providers is no longer sent to Ollama (merged)
 - [aws-powertools/powertools-lambda-python#8617](https://github.com/aws-powertools/powertools-lambda-python/pull/8617): wrap `GetParameters` client errors in `get_parameters_by_name` (merged, released in v3.39.0)
+- [existence-master/Sentient#479](https://github.com/existence-master/Sentient/pull/479): an OpenAI-compatible API so other apps can chat with Sentient, with its approvals still in place (merged)
 - [existence-master/Sentient#515](https://github.com/existence-master/Sentient/pull/515): demo seed scripts stay quiet and never touch the real data folder (merged)
 - [existence-master/Sentient#486](https://github.com/existence-master/Sentient/pull/486): activity timeline finds a tool call's details by its id, not its timestamp (merged)
 - [existence-master/Sentient#476](https://github.com/existence-master/Sentient/pull/476): memory saves the user's name instead of "the user" (merged)
+- [liliu-z/stashbase#308](https://github.com/liliu-z/stashbase/pull/308): the agent stops retrying for minutes when the hosted model provider is down, and says so (merged)
+- [liliu-z/stashbase#311](https://github.com/liliu-z/stashbase/pull/311): agents are told when a PDF or DOCX conversion failed, instead of being told to wait (merged)
+- [liliu-z/stashbase#310](https://github.com/liliu-z/stashbase/pull/310): fewer approval cards for read-only commands in Auto mode (merged)
+- [liliu-z/stashbase#307](https://github.com/liliu-z/stashbase/pull/307): the agent's `move_file` moves any ordinary file, not only ones StashBase can display (merged)
+- [liliu-z/stashbase#306](https://github.com/liliu-z/stashbase/pull/306): one unreadable file no longer makes moving or renaming another file fail (merged)
+- [liliu-z/stashbase#309](https://github.com/liliu-z/stashbase/pull/309): older Windows-1252 exports open read-only instead of being refused (merged)
+- [liliu-z/stashbase#264](https://github.com/liliu-z/stashbase/pull/264): the search index stops reserving about 1.2 GB of memory it never used on Windows (merged)
+- [liliu-z/stashbase#282](https://github.com/liliu-z/stashbase/pull/282): the tab strip's plus says "New document", so it isn't mistaken for a new chat (merged)
 - [liliu-z/stashbase#225](https://github.com/liliu-z/stashbase/pull/225): scheduled-task run results, missed days, Windows test fixes (merged)
 - [j-haacker/CryoSwath#52](https://github.com/j-haacker/CryoSwath/pull/52): pixi support and install docs (merged)
+- [existence-master/Sentient#559](https://github.com/existence-master/Sentient/pull/559): a prompt-injection benchmark through web pages, emails and files, run on a local qwen3:8b (under review)
+- [existence-master/Sentient#567](https://github.com/existence-master/Sentient/pull/567): a code step that changes a file nobody mentioned asks first (under review)
+- [strands-agents/harness-sdk#6415](https://github.com/strands-agents/harness-sdk/pull/6415): the steering judge caches its fixed instructions apart from each call's history (under review)
+- [strands-agents/harness-sdk#6454](https://github.com/strands-agents/harness-sdk/pull/6454): `retrieve_context` refuses offloaded video and audio instead of returning token-heavy base64 (under review)
 
 ## Contact
 
