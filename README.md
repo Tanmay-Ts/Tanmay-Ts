@@ -12,12 +12,12 @@ $ whoami
 Tanmay Surte, AI engineer
 builds LLM agents, and the tests and evals that keep them honest
 
-$ cat focus.txt
+$ head focus.txt
 → agent safety: prompt injection, approvals, guards in code the model can't talk past
 → evals that check what a model does, not what it says it does
 → small open models on everyday laptops
 
-$ cat off-hours.txt
+$ head off-hours.txt
 MMA: drill, spar, watch the tape, fix one thing. same loop as a good eval.
 ```
 
